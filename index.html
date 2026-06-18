@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Maneger</title>
+    <link rel="stylesheet" href="srtyle.css">
+</head>
+
+<body>
+
+    <div id="task-overlay">
+        <div id="cross">
+            <h1 id="overlay-cross">X</h1>
+        </div>
+        <div id="task-box">
+            <input class="inp1" type="text" required placeholder="Enter task">
+            <select class="inp2" id="category" required>
+                <option value="" selected disabled>Category :</option>
+                <option value="study">Study</option>
+                <option value="work">Work</option>
+                <option value="personal">Personal</option>
+                <option value="other">Other</option>
+            </select>
+            <textarea class="inp3" required placeholder="Description"></textarea>
+            <input id="task-submit" type="submit" value="submit">
+        </div>
+    </div>
+    <main>
+        <div id="top">
+            <h1>Task Manager :-</h1>
+            <button id="addTask">Add Task</button>
+        </div>
+        <div id="task-list"></div>
+
+    </main>
+
+    <div id="counter-box">
+        <h1>Filter :</h1>
+        <div id="count">
+            <div id="total-box">
+                <h3>Total - <span>0</span>
+                </h3></div>
+            <div id="completed-box">
+                <h3>Complete - <span>0</span></h3>
+            </div>
+            <div id="pending-box">
+                <h3>Pending - <span>0</span></h3>
+            </div>
+        </div>
+    </div>
+
+    <form id="attributes-form" action="">
+        <div id="attributes-form-div">
+            <h1>Attributes vs Properties :</h1>
+            <input id="inp4" type="text" value="Initial Value">
+            <button id="formButton">Compare Attributes & Property</button>
+        </div>
+    </form>
+
+    <div id="propegation-part">
+        <h1>Event Propagation :</h1>
+        <div id="propegation-part-box">
+            <div id="propegation-part-left">
+                <h3>Capturing</h3>
+                <div id="propegation-part-left-box">
+                    <div id="box-up">
+                        <div id="box">
+                            <h4>Grandparent</h4>
+                        </div>
+                        <div id="line"></div>
+                        <div id="box">
+                            <h4>Parent</h4>
+                        </div>
+                        <div id="line"></div>
+                        <div id="box">
+                            <h4>Child</h4>
+                        </div>
+                    </div>
+                    <div class="box">
+                        Click me!
+                    </div>
+                    <div class="line"></div>
+                    <div class="height-line"></div>
+                </div>
+            </div>
+            <div id="propegation-part-right">
+                <h3>Bubbling</h3>
+                <div id="propegation-part-right-box">
+                    <div id="box-up">
+                        <div id="box">
+                            <h4>Click me!</h4>
+                        </div>
+                        <div id="line"></div>
+                        <div id="box">
+                            <h4>Child</h4>
+                        </div>
+                        <div id="line"></div>
+                        <div id="box">
+                            <h4>Parent</h4>
+                        </div>
+                    </div>
+                    <div class="box">
+                        Grandparent
+                    </div>
+                    <div class="line"></div>
+                    <div class="height-line"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="rendering-part">
+        <h1>Browser Rendering Pipeline :</h1>
+        <div id="rendering-part-box">
+            <div id="rendering-part-box-top">
+                <div id="rendering-part-box-part">
+                    <h3>HTML Source</h3>
+                    <p>Raw bytes received from server</p>
+                </div>
+                <div id="rendering-line"></div>
+                <div id="rendering-part-box-part">
+                    <h3>Tokenization</h3>
+                    <p>Bytes - tokens (tags, attrs, text)</p>
+                </div>
+                <div id="rendering-line"></div>
+                <div id="rendering-part-box-part">
+                    <h3>Parsing</h3>
+                    <p>Tokens - node objects</p>
+                </div>
+                <div id="rendering-line"></div>
+                <div id="rendering-part-box-part">
+                    <h3>Dom Tree</h3>
+                    <p>Structured dovument object model</p>
+                </div>
+            </div>
+            <div id="render-bottom">
+                <h4>DOB Tree + CSSOM Tree</h4>
+                <div id="render-bot-line"></div>
+                <h4>Render Tree</h4>
+                <div id="render-bot-line"></div>
+                <h4>Layout</h4>
+                <div id="render-bot-line"></div>
+                <h4>Paint</h4>
+                <div id="render-bot-line"></div>
+                <h4>Composite</h4>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
